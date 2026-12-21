@@ -12,7 +12,7 @@
   <a href="https://mahimrio.github.io/My_Portfolio/">
     <img src="https://img.shields.io/badge/Rianto.dev-Portfolio-38BDF8?style=for-the-badge&logo=vercel&logoColor=060d1f&labelColor=0b162c" alt="Portfolio" />
   </a>
-  <a href="https://linkedin.com/in/mahim-abdullah-rianto">
+  <a href="www.linkedin.com/in/mahimrio">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-60A5FA?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0b162c" alt="LinkedIn" />
   </a>
   <a href="mailto:mahim.cse.20230104015@aust.edu">
