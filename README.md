@@ -4,15 +4,15 @@
 
 <div align="center">
   <a href="https://mahimrio.github.io/My_Portfolio/">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Full-Stack+Web+Engineer;Applied+AI+%26+Edge+LLM+Systems;Embedded+Systems+%26+Data+Pipelines;CSE+Undergraduate+%40+AUST%2C+Dhaka" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Full-Stack+Web+Developer;Applied+AI+%26+Multi-Agent+Systems;Embedded+Systems+%26+Data+Pipelines;CSE+Undergraduate+%40+AUST%2C+Dhaka" alt="Typing SVG" />
   </a>
 </div>
 
 <p align="center">
   <a href="https://mahimrio.github.io/My_Portfolio/">
-    <img src="https://img.shields.io/badge/Rianto.dev-Portfolio-38BDF8?style=for-the-badge&logo=vercel&logoColor=060d1f&labelColor=0b162c" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/Rianto.dev-Portfolio-38BDF8?style=for-the-badge&logo=vercel&logoColor=38BDF8&labelColor=0b162c" alt="Portfolio" />
   </a>
-  <a href="www.linkedin.com/in/mahimrio">
+  <a href="https://www.linkedin.com/in/mahimrio">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-60A5FA?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0b162c" alt="LinkedIn" />
   </a>
   <a href="mailto:mahim.cse.20230104015@aust.edu">
@@ -22,7 +22,7 @@
 
 <p align="center">
   Computer Science &amp; Engineering undergraduate at <strong>Ahsanullah University of Science and Technology (AUST)</strong>, Dhaka.<br>
-  Focused on full-stack web engineering, applied AI systems, embedded hardware, and automated data pipelines.
+  Building full-stack web applications, applied AI systems, embedded hardware, and automated data pipelines.
 </p>
 
 ---
@@ -33,21 +33,21 @@
   <tr>
     <td width="50%" valign="top">
       <strong>Full-Stack Engineering</strong><br>
-      Building scalable web applications with TypeScript, React, Next.js, FastAPI, PostgreSQL, and Supabase.
+      Building responsive web platforms with TypeScript, React, Next.js, Node.js, FastAPI, ASP.NET Core, Laravel, and Supabase/PostgreSQL.
     </td>
     <td width="50%" valign="top">
-      <strong>Applied AI &amp; Systems</strong><br>
-      Working on RAG pipelines, multi-agent workflows, and 4-bit quantized LLMs for constrained edge hardware.
+      <strong>Applied AI &amp; Multi-Agent Systems</strong><br>
+      Designing bilingual AI applications, RAG pipelines, and multi-agent workflows powered by Gemini, Groq, and DeepSeek APIs.
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <strong>Data Pipelines</strong><br>
-      Automated geospatial and satellite data ingestion (NASA SWOT, GPM IMERG) and real-time analytics.
+      <strong>Data Pipelines &amp; Analytics</strong><br>
+      Automated satellite and geospatial data ingestion (NASA SWOT, GPM IMERG) alongside real-time telemetry dashboards.
     </td>
     <td width="50%" valign="top">
-      <strong>Research &amp; Competitions</strong><br>
-      Active in national and international hackathons alongside undergraduate systems and embedded research.
+      <strong>Embedded Systems &amp; Competitions</strong><br>
+      Prototyping Arduino and microcontroller systems alongside national &amp; international hackathons (IAIT 1st Runner-Up, FastRoboX 2nd Runner-Up, NASA Space Apps).
     </td>
   </tr>
 </table>
@@ -65,15 +65,17 @@
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" height="36" alt="C++" />
   <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" height="36" alt="Java" />
+  <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" height="36" alt="React" />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" height="36" alt="Next.js" />
   <img width="12" />
   <img src="https://cdn.simpleicons.org/tailwindcss/06B6D4" height="36" alt="Tailwind CSS" />
+  <br /><br />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" height="36" alt="Node.js" />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" height="36" alt="FastAPI" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" height="36" alt="Node.js" />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/laravel/laravel-original.svg" height="36" alt="Laravel" />
   <img width="12" />
@@ -81,22 +83,11 @@
   <img width="12" />
   <img src="https://cdn.simpleicons.org/supabase/3ECF8E" height="36" alt="Supabase" />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" height="36" alt="Docker" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" height="36" alt="MongoDB" />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" height="36" alt="AWS" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/arduino/arduino-original.svg" height="36" alt="Arduino" />
   <img width="12" />
   <img src="https://cdn.simpleicons.org/git/F05032" height="36" alt="Git" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" height="36" alt="VS Code" />
-</div>
-
----
-
-<h2 align="left">GitHub Activity</h2>
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Mahimrio&show_icons=true&bg_color=060d1f&title_color=38bdf8&text_color=cbd5e1&icon_color=60a5fa&border_color=1e3a5f&border_radius=10" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mahimrio&layout=compact&bg_color=060d1f&title_color=38bdf8&text_color=cbd5e1&border_color=1e3a5f&border_radius=10" alt="Top Languages" />
 </div>
 
 <div align="center">
